@@ -1,0 +1,20 @@
+Origin: Nearby Transfer
+Label: Nearby Transfer
+Suite: stable
+Version: 1.0
+Codename: ios6
+Architectures: iphoneos-arm
+Description: Nearby Transfer updates for iOS 6.
+Date: Thu, 10 Dec 2026 03:11:10 GMT
+MD5Sum:
+ d8212e8f466858d05c21fc38add5cab4 526 Packages
+ 1862c4035a4054ab66eb0cefba1c3847 371 Packages.gz
+ 99191eb0cd71a624012c323258553db7 413 Packages.bz2
+SHA1:
+ 64ef1ab2a472b82a271a478509a117149ef77042 526 Packages
+ 11b3f3424fdac7dea9be2595757352f53eddd8a5 371 Packages.gz
+ 833cae6fbda238a25c2a9b1b49aa461619488e56 413 Packages.bz2
+SHA256:
+ 67ab68bf0707586904d61203efb497a36a5a757a74d7ce926423ba9d3911bdd8 526 Packages
+ ccac2f0c045aa670e23b317137baa2c35c8408b0786db0c18b8f7764b54648d6 371 Packages.gz
+ f3c866b9ceed4f3addd68664492d81009c5cfee73a0c03130864315871cc42be 413 Packages.bz2

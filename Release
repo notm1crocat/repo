@@ -5,16 +5,16 @@ Version: 1.0
 Codename: ios6
 Architectures: iphoneos-arm
 Description: Nearby Transfer updates for iOS 6.
-Date: Thu, 10 Dec 2026 13:42:57 GMT
+Date: Thu, 10 Dec 2026 13:53:56 GMT
 MD5Sum:
- af98df3a3b42e2ad284df914abd7206d 1054 Packages
- 1b844a057b197062284e84682f17e628 486 Packages.gz
- 269ad7088d0845a66a51b32485f117f8 573 Packages.bz2
+ aad0f1e8f184ec924717abe1f3fd8428 1584 Packages
+ 8f0ebff492a048da15d91b914adfada3 594 Packages.gz
+ 957b54bcc18ef42acc3a93e0492b3c81 707 Packages.bz2
 SHA1:
- 01f9ff30b0d491781bcc8b3cebae68af5dacb0df 1054 Packages
- eb7e43e0ab9893459aab0d2336476da4132c26be 486 Packages.gz
- f74f696fbc1c1d611be69aa78c13070bb9ffcf97 573 Packages.bz2
+ 4625795049e25531c1415ded90e3470d708a03a1 1584 Packages
+ f1b70d368d9e70d386f93375be8db726bfc98411 594 Packages.gz
+ b94f826b894d767f74da646b6c9779c9b4673a58 707 Packages.bz2
 SHA256:
- f6a9fe39f2e4334084ecef1d0f333e6bc0946d89874f7bc2fd2f493f145ab009 1054 Packages
- 6f56c28aa0c416a26679e857bf05b14ad8dfccba84dd2bc5a9a836e14a51269d 486 Packages.gz
- fb308bacba92ffc10bfbbffe3ddd0cb6f6e1ad4c17a83e1db4cf5dde0dedca0f 573 Packages.bz2
+ e5f537e0b9bc4a0f221e331fbb06062c1c61a1bb9da1ae81b731ec60571c9702 1584 Packages
+ 89e47b817e1dd717214bfa265185f1868ae1c5ce1cf21731435c088c85be76e2 594 Packages.gz
+ 60c2b903517a6ed74ad1e5826a3193ce8462af2f08ebf9d37da486a538730512 707 Packages.bz2

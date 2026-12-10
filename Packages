@@ -28,3 +28,18 @@ Section: Utilities
 Description: Standalone AWDL diagnostics with an exportable log.
 Name: Nearby Transfer Diagnostics
 
+Package: local.nearbytransfer.diagnostics
+Version: 0.1.5-1+debug
+Architecture: iphoneos-arm
+Maintainer: Nearby Transfer
+Installed-Size: 152
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/nearbytransfer-diagnostics-0.1.5.deb
+Size: 43418
+MD5sum: 7710897755192dfddb8f91acf1723d2d
+SHA1: ef2e2a49c81e77c91e1646c0af74403331519fea
+SHA256: 0aea63c3b2aa5f417fb3ee5b8bd74faa96f3ed1f7eb44a2f8c0fd90825a52f87
+Section: Utilities
+Description: Standalone AWDL diagnostics with an exportable log.
+Name: Nearby Transfer Diagnostics
+

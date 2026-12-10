@@ -5,16 +5,16 @@ Version: 1.0
 Codename: ios6
 Architectures: iphoneos-arm
 Description: m1crorepo updates for iOS 6.
-Date: Thu, 10 Dec 2026 14:25:50 GMT
+Date: Thu, 10 Dec 2026 14:51:50 GMT
 MD5Sum:
- eb2cc323c460f91fcb25c1d4586928f4 3033 Packages
- 16f9875fb9d81629c4cf99a1652ffcdc 922 Packages.gz
- 2b2efc9866f23d5ab64bb8afe0428242 1085 Packages.bz2
+ 3964108703a692bd13369eb257e7ec0c 3518 Packages
+ 4d8581fa387317eaf3790fcf43d791df 1021 Packages.gz
+ a96790e0759ee6015b9eea141a9b1248 1177 Packages.bz2
 SHA1:
- ad2a92a0b0963a14d9469bbdfa85be80cf6e05cf 3033 Packages
- b25c4b8aafe8a14c9bdc6a159cdc4f338b6072e6 922 Packages.gz
- 6fdd7854b9f2919a61c749d4652aaf7cf7d43dd6 1085 Packages.bz2
+ f6af84599a7246b5e9d8d2042355fef917a47936 3518 Packages
+ 8162a8963c105e2354dfbca00429a0bdb596dc33 1021 Packages.gz
+ 8275cd111a9ee9e6956d9d857d4151dc43afcb2d 1177 Packages.bz2
 SHA256:
- 7cf48dcc140faf4b52b4fa0b6d01cefb3d9ca307e3050464a9c7ba347efddf72 3033 Packages
- 818a2f4a9f6119c0f3fee1430cb59a9f9b3a977fedd15679ce513a8a242f5bb9 922 Packages.gz
- d72e916e8622c51b07ed4325a2eee2c45190d65f9a725393963fbbf89f73417e 1085 Packages.bz2
+ 0ba24206f5911a5aafdb622e08f0e559ad46714015e6640cd7bd920531c14b0e 3518 Packages
+ 0247bff1ac6ed9e81951265e3fa3cc8bd7b18574c9fb21f2cdd2e2ce8e06c83f 1021 Packages.gz
+ b5ceadd0ea30013e8bb1771df0fdc9989db0de6f9a264adf49e79497c601e0e9 1177 Packages.bz2

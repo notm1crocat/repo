@@ -73,3 +73,18 @@ Section: Utilities
 Description: Standalone AWDL diagnostics with an exportable log.
 Name: SixDrop
 
+Package: local.nearbytransfer.diagnostics
+Version: 0.1.8-1+debug
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 156
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/sixdrop-0.1.8.deb
+Size: 47116
+MD5sum: 5c0ad61fa6c5dd4e5fa42f4717766927
+SHA1: a78b76e7f69324b7eb92a68efa4d827702dfedc2
+SHA256: 866c7406edf65dca08826d04fb084e1577e8a633b841a4594496756f6d31a5bd
+Section: Utilities
+Description: Standalone AWDL diagnostics with an exportable log.
+Name: SixDrop
+

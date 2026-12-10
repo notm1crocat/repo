@@ -1,20 +1,20 @@
-Origin: Nearby Transfer
-Label: Nearby Transfer
+Origin: m1crorepo
+Label: m1crorepo
 Suite: stable
 Version: 1.0
 Codename: ios6
 Architectures: iphoneos-arm
-Description: Nearby Transfer updates for iOS 6.
-Date: Thu, 10 Dec 2026 13:53:56 GMT
+Description: m1crorepo updates for iOS 6.
+Date: Thu, 10 Dec 2026 13:59:42 GMT
 MD5Sum:
- aad0f1e8f184ec924717abe1f3fd8428 1584 Packages
- 8f0ebff492a048da15d91b914adfada3 594 Packages.gz
- 957b54bcc18ef42acc3a93e0492b3c81 707 Packages.bz2
+ 049850866101247d8a3c3e3a68fc522e 2067 Packages
+ c4960e81c9634610162456dff3394d98 714 Packages.gz
+ f0cabfba58e0d40e1b04f56370f3ad26 856 Packages.bz2
 SHA1:
- 4625795049e25531c1415ded90e3470d708a03a1 1584 Packages
- f1b70d368d9e70d386f93375be8db726bfc98411 594 Packages.gz
- b94f826b894d767f74da646b6c9779c9b4673a58 707 Packages.bz2
+ 876b2ee7ad0f6b6049431245aedca1bdfce08fa0 2067 Packages
+ 0354cd553bd14ca7c30939ccc9cd778649f762c7 714 Packages.gz
+ 0a36f80c5f68dedb5330640544579047119058af 856 Packages.bz2
 SHA256:
- e5f537e0b9bc4a0f221e331fbb06062c1c61a1bb9da1ae81b731ec60571c9702 1584 Packages
- 89e47b817e1dd717214bfa265185f1868ae1c5ce1cf21731435c088c85be76e2 594 Packages.gz
- 60c2b903517a6ed74ad1e5826a3193ce8462af2f08ebf9d37da486a538730512 707 Packages.bz2
+ d9b8df122cf45ae44cd2b49d7edd603aeb6261316c5e780277fcf2ba3a2444ed 2067 Packages
+ 4dba9af5df026b5d7ed5ca8d0337ce767b3bab1d8d128dea5fb6ae8dcbf93615 714 Packages.gz
+ a4603e549212edc3f28b93056437ab45850b92dbc38948da59e82da8a7e147c0 856 Packages.bz2

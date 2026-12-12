@@ -149,6 +149,22 @@ Section: Utilities
 Description: Standalone AWDL diagnostics with an exportable log.
 Name: SixDrop
 
+Package: local.sixdrop.bcmcheck
+Version: 0.2.1
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 52
+Depends: firmware (>= 6.1.4), firmware (<< 7.0)
+Filename: debs/sixdrop-bcm-check-0.2.1-experimental.deb
+Size: 5390
+MD5sum: 68b629d1563a9674a05ce1d6f97673c2
+SHA1: 498d16a10c74468936019535004818b0a835a13a
+SHA256: e83f57a14e6e59842298565aefae75a4dc70c063acd49d8fc4e05313e9539a66
+Section: Utilities
+Description: Experimental read-only BCM4334 firmware and board matching check. Run sixdrop-bcm-check on iPhone5,2 10B350. Does not install firmware.
+Author: SixDrop
+Name: SixDrop BCM Check (Experimental)
+
 Package: local.sixdrop.passive
 Version: 0.2.0
 Architecture: iphoneos-arm

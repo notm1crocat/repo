@@ -2,23 +2,23 @@ Version: 1.0
 Description: m1crorepo updates for iOS 6.
 Architectures: iphoneos-arm
 Codename: ios6
-Date: Sat, 12 Dec 2026 05:48:12 +0000
+Date: Sat, 12 Dec 2026 10:07:22 +0000
 Label: m1crorepo
 Origin: m1crorepo
 Suite: stable
 MD5Sum:
- d8b5c4c08a7f181d99af66623c055f84             6136 Packages
- 71a0e920d1b121bd1d6de4f349d3a678             1970 Packages.bz2
- eaa5ce1f7be5aab0565844169c168d1a             1820 Packages.gz
+ cf66f0334ffafff6fc1973f2710674a1             6798 Packages
+ 1767fe493e6c1da35828e1b218623864             2201 Packages.bz2
+ b94201420a5a008fb42a8fa0e12e6a6f             2082 Packages.gz
 SHA1:
- ff2985e47aeba10fa0aa4256589e805fb0c5e283             6136 Packages
- ff03fea57598814197a6a1606660a35e83001a5a             1970 Packages.bz2
- b20f552c9dec63b70b500ac4c834f91c91a7c91e             1820 Packages.gz
+ 97e071aa62b202708c1a45c13b785d0dee78a995             6798 Packages
+ 226e78a98e206e5fe9c4b377e5b5a4b6fbc2d03c             2201 Packages.bz2
+ 055fbc1a2b37f2650c121057963e07516072f288             2082 Packages.gz
 SHA256:
- df19bd7905d04a4565a6c411f270a437c7c4caae44af7973b4a5b8e32c0e0993             6136 Packages
- ea6809da5defb1818fab1b44fca58f5fb199cb40a5327e143eddab0e9d755c7d             1970 Packages.bz2
- eebca06f60001983b4b1821bca90c538d46359f63ebd26b50765abf0252e9a98             1820 Packages.gz
+ 8b8354789ae6e03c19fbe8bb97ae2bc0e0583c243d91e1adeff5bdd81fd99963             6798 Packages
+ 75d743846998ff9746469484d35776fc21b100088c81bd69a536ca921b11f966             2201 Packages.bz2
+ 9201336ce3e82ec45d7dd26367d8db0d6d374cc30ce1dfeac66e68277c748df9             2082 Packages.gz
 SHA512:
- 1160d7b2fe1a5fc38fc60865987c654ae3365fef88e5f681f878a0cb9e6532ac83d74b1c30797d4ed2c0975b63c377b4b1834e987a83047b286bab156fb23c24             6136 Packages
- fd51ecd43f01b4940e15b7f3778439301e68810c7e0e9997a2720d70f4981b9f14cca476b00ee86386c7f4e38cef3f9347cd1018791641c87f87b351b7c0f6e2             1970 Packages.bz2
- 6939cff2668893d69d25834839d8c2c30b591fda3269c0de29e0fc036644c3eff16c8c92d5724dc5aa00cff940329d785ed992414fb679af3b4ac1c524374830             1820 Packages.gz
+ 040e1da077be2d88a573d758fa6f26d6f68833053c4fde025921e1579f7cb4e90b4be0ef734a9def3165a02651ba279310e0f9d4fb682db84711da6a9c2734eb             6798 Packages
+ dfdb02376238deb4ae4a0b763ecbad568ca0d0ff73f5a39fc1b3dfe09b88d2a522c1120cd04a74cd86624710a0ae9cf7033c410b2b059fb86dbe58ad6ad90bcf             2201 Packages.bz2
+ 472c08ac35193f3ba0c8d84e10471cb3be5e8ce9e69a7aa028896d333376d72323bbf51a8a6128df7437a5c98ee6f4a756987919051c36515679d2bd6ec5c856             2082 Packages.gz

@@ -181,3 +181,19 @@ Description: Read-only en0 and awdl0 snapshots. Run sixdrop-passive in a termina
 Author: SixDrop
 Name: SixDrop Passive
 
+Package: local.sixdrop.synclab
+Version: 0.2.3~experimental1
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 56
+Depends: firmware (>= 6.1.4), firmware (<< 7.0)
+Filename: debs/sixdrop-sync-lab-0.2.3-experimental1.deb
+Size: 11368
+MD5sum: b3edbc7814ebe6e7476c15aed00ac7d1
+SHA1: f6af8d6bf9e7db5fcb6418ebdbb708ea85de4496
+SHA256: 4a6ba291047c43167cede3e6b800d798bfc199ff65e94c0afdb9bd5a06eb1e1e
+Section: Development
+Description: Temporary AWDL timing trial for N42 10B350 with BCM 6.25.63.38 only. Requires root, USB recovery and explicit --trial. May interrupt Wi-Fi. No firmware or file transfer.
+Author: SixDrop
+Name: SixDrop Sync Lab (Experimental)
+

@@ -181,6 +181,22 @@ Description: Read-only en0 and awdl0 snapshots. Run sixdrop-passive in a termina
 Author: SixDrop
 Name: SixDrop Passive
 
+Package: local.sixdrop.servicelab
+Version: 0.2.4~experimental1
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 56
+Depends: firmware (>= 6.1.4), firmware (<< 7.0)
+Filename: debs/sixdrop-service-lab-0.2.4-experimental1.deb
+Size: 13636
+MD5sum: 44719a2d76986174004d87b59310897a
+SHA1: 68c14d022e9951446082153e379f3d2ca025d502
+SHA256: 3a13d263f04002896a5676c3d856ccffdbe1523b986423fe0e799ff74fa99f48
+Section: Development
+Description: Temporary AWDL service advertisement trial for N42 10B350 with BCM 6.25.63.38 only. Requires root, USB recovery and explicit --trial. May interrupt Wi-Fi. No firmware or file transfer.
+Author: SixDrop
+Name: SixDrop Service Lab (Experimental)
+
 Package: local.sixdrop.synclab
 Version: 0.2.3~experimental1
 Architecture: iphoneos-arm

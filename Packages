@@ -1,3 +1,19 @@
+Package: local.nearbytransfer
+Version: 0.3.0-3+debug
+Architecture: iphoneos-arm
+Maintainer: Nearby Transfer
+Installed-Size: 76
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/nearbytransfer-0.3.0-3.deb
+Size: 22420
+MD5sum: fc9d73ebbfcf1be945bb0d86eb693176
+SHA1: c4a4c9e290e1c592cbc700b18b1784a6454b7977
+SHA256: 10ed7ae64b65606e5e0fdbbee76e7b8be38ca1786cc876a96a6c61dda32ab34f
+Section: Addons (NotificationCenter)
+Description: Browse for nearby AirDrop services over AWDL from iOS 6.
+Author: Nearby Transfer
+Name: Nearby Transfer
+
 Package: local.nearbytransfer.diagnostics
 Version: 0.1.3-2+debug
 Architecture: iphoneos-arm
@@ -102,4 +118,50 @@ SHA256: b8d793808476130ced66e414fb4775806404be519b47ec3a9e840178a6e6bfda
 Section: Utilities
 Description: Standalone AWDL diagnostics with an exportable log.
 Name: SixDrop
+
+Package: local.nearbytransfer.diagnostics
+Version: 0.1.8-5+debug
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 180
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/sixdrop-0.1.8-5.deb
+Size: 58850
+MD5sum: d974707c8ec42048c349edab8fe0c4ec
+SHA1: 3344177909ac12bb4dbc303a0abc093fb43a71db
+SHA256: 4b8b109a538c309a350d57f70bd4309984811c367d61b267735072fab2b4d47d
+Section: Utilities
+Description: Standalone AWDL diagnostics with an exportable log.
+Name: SixDrop
+
+Package: local.nearbytransfer.diagnostics
+Version: 0.1.9-5+debug
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 184
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/sixdrop-0.1.9-5.deb
+Size: 65020
+MD5sum: 226574b5a658caa2edae35140507a904
+SHA1: 4d64267b317afe5a85c9c42fda2681f6007b77a6
+SHA256: 0bb34839993bde80547c32783ce069b88ad1ca77f87de886037e65ea77a396d9
+Section: Utilities
+Description: Standalone AWDL diagnostics with an exportable log.
+Name: SixDrop
+
+Package: local.sixdrop.passive
+Version: 0.2.0
+Architecture: iphoneos-arm
+Maintainer: SixDrop
+Installed-Size: 52
+Depends: firmware (>= 6.0)
+Filename: debs/sixdrop-passive-0.2.0.deb
+Size: 5050
+MD5sum: a55fb3c4717ba0ef73eb7e771856e4d5
+SHA1: ae33ed08e297e4aa9688aec27c28ebb6fb26b3d6
+SHA256: 901794b7b2ce68001243f72a4e8ccd36266fb6c85a346861300006c8fd58994a
+Section: Utilities
+Description: Read-only en0 and awdl0 snapshots. Run sixdrop-passive in a terminal.
+Author: SixDrop
+Name: SixDrop Passive
 
